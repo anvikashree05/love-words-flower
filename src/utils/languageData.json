@@ -1,0 +1,22 @@
+
+[
+  { "lang": "English", "text": "I Love You", "font": "latin" },
+  { "lang": "Hindi", "text": "मैं तुमसे प्यार करता हूँ", "font": "devanagari" },
+  { "lang": "Bengali", "text": "আমি তোমাকে ভালোবাসি", "font": "bengali" },
+  { "lang": "French", "text": "Je t'aime", "font": "latin" },
+  { "lang": "Spanish", "text": "Te amo", "font": "latin" },
+  { "lang": "Portuguese", "text": "Eu te amo", "font": "latin" },
+  { "lang": "Italian", "text": "Ti amo", "font": "latin" },
+  { "lang": "German", "text": "Ich liebe dich", "font": "latin" },
+  { "lang": "Japanese", "text": "愛してる", "font": "jp" },
+  { "lang": "Korean", "text": "사랑해", "font": "kr" },
+  { "lang": "Chinese (Simplified)", "text": "我爱你", "font": "sc" },
+  { "lang": "Russian", "text": "Я тебя люблю", "font": "latin" },
+  { "lang": "Turkish", "text": "Seni seviyorum", "font": "latin" },
+  { "lang": "Thai", "text": "ฉันรักคุณ", "font": "thai" },
+  { "lang": "Greek", "text": "Σ' αγαπώ", "font": "greek" },
+  { "lang": "Kannada", "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ", "font": "kannada" },
+  { "lang": "Tamil", "text": "நான் உன்னை காதலிக்கிறேன்", "font": "tamil" },
+  { "lang": "Telugu", "text": "నేను నిన్ను ప్రేమిస్తున్నాను", "font": "telugu" },
+  { "lang": "Malayalam", "text": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു", "font": "malayalam" }
+]
